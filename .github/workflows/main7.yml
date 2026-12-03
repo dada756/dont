@@ -1,4 +1,4 @@
-name: listed 17 prs6 doom
+name: after_listed 17 prs6 doom
 on:
   workflow_dispatch:
 permissions:
@@ -30,14 +30,14 @@ jobs:
           # --- STATIC CONFIGURATION ---
           DATES: '20261217'
           VENUE_CODE: 'PRHN'
-          DESIRED_SEATS: 'I:18,19,20,21,22,23,24,25,26,27,28,29,30,31; J:18,19,20,21,22,23,24,25,26,27,28,29,30,31; K:18,19,20,21,22,23,24,25,26,27,28,29,30,31;'
+          DESIRED_SEATS: 'I:18,19,20,21,22,23,24,25,26,27,28,29,30,31; J:18,19,20,21,22,23,24,25,26,27,28,29,30,31; K:18,19,20,21,22,23,24,25,26,27,28,29,30,31; L:18,19,20,21,22,23,24,25,26,27,28,29,30,31; M:18,19,20,21,22,23,24,25,26,27,28,29,30,31; N:18,19,20,21,22,23,24,25,26,27,28,29,30,31;'
 
           TARGET_EVENT: ''
           TARGET_SCREEN: '6'
           TARGET_ATTRIBUTE: ''
           TARGET_DIMENSION: ''
           TARGET_LANGUAGE: ''
-          TARGET_SESSIONS: ''
+          TARGET_SESSIONS: '259273,259274,259275'
           TARGET_TIME_START: ''
           TARGET_TIME_END: ''
           # Performance Parameters
