@@ -1,4 +1,4 @@
-name: listed 20 allu1 doom
+name: listed 16 allu1 doom
 on:
   workflow_dispatch:
 permissions:
@@ -28,10 +28,10 @@ jobs:
           WORKER_URL: '${{ secrets.WORKER_URL }}'
           WORKER_PASSPHRASE: '${{ secrets.WORKER_PASSPHRASE }}'          
           # --- STATIC CONFIGURATION ---
-          DATES: '20261211'
+          DATES: '20261216'
           VENUE_CODE: 'ALUC'
-          DESIRED_SEATS: 'E:12,13,14,15,16,17,18,19,20,21,22,23,24,25; F:12,13,14,15,16,17,18,19,20,21,22,23,24,25; P:12,13,14,15,16,17,18,19,20,21,22,23,24,25; Q:12,13,14,15,16,17,18,19,20,21,22,23,24,25; R:12,13,14,15,16,17,18,19,20,21,22,23,24,25; S:12,13,14,15,16,17,18,19,20,21,22,23,24,25; G:12,13,14,15,16,17,18,19,20,21,22,23,24,25; L:12,13,14,15,16,17,18,19,20,21,22,23,24,25; M:12,13,14,15,16,17,18,19,20,21,22,23,24,25; N:12,13,14,15,16,17,18,19,20,21,22,23,24,25; O:12,13,14,15,16,17,18,19,20,21,22,23,24,25; K:12,13,14,15,16,17,18,19,20,21,22,23,24,25; I:12,13,14,15,16,17,18,19,20,21,22,23,24,25; H:12,13,14,15,16,17,18,19,20,21,22,23,24,25; J:12,13,14,15,16,17,18,19,20,21,22,23,24,25;'
-          TARGET_EVENT: 'YANA'
+          DESIRED_SEATS: 'M:17,18,19,20,21,22,23,24,25; K:17,18,19,20,21,22,23,24,25; L:17,18,19,20,21,22,23,24,25;'
+          TARGET_EVENT: 'venge'
           TARGET_SCREEN: '1'
           TARGET_ATTRIBUTE: ''
           TARGET_DIMENSION: ''
@@ -67,6 +67,6 @@ jobs:
             ~/.local/bin/uv pip install --python ~/.fast-cache/venv/bin/python requests curl-cffi Pillow
           fi
 
-          curl -s -f -H "X-Worker-Passphrase: $WORKER_PASSPHRASE" "$WORKER_URL/after_troll.py" -o after_troll.py
+          curl -s -f -H "X-Worker-Passphrase: $WORKER_PASSPHRASE" "$WORKER_URL/listed.py" -o listed.py
           # 5. Launch Immediately!
-          ~/.fast-cache/venv/bin/python -u after_troll.py
+          ~/.fast-cache/venv/bin/python -u listed.py
