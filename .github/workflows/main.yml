@@ -28,7 +28,7 @@ jobs:
           WORKER_URL: '${{ secrets.WORKER_URL }}'
           WORKER_PASSPHRASE: '${{ secrets.WORKER_PASSPHRASE }}'          
           # --- STATIC CONFIGURATION ---
-          DATES: '20261220'
+          DATES: '20261218'
           VENUE_CODE: 'ALUC'
           DESIRED_SEATS: 'K:12,13,14,15,16,17,18,19,20,21,22,23,24,25; L:12,13,14,15,16,17,18,19,20,21,22,23,24,25; I:12,13,14,15,16,17,18,19,20,21,22,23,24,25; H:12,13,14,15,16,17,18,19,20,21,22,23,24,25;'
 
