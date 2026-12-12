@@ -30,7 +30,7 @@ jobs:
           # --- STATIC CONFIGURATION ---
           DATES: '20261217'
           VENUE_CODE: 'ALUC'
-          DESIRED_SEATS: 'K:16,17,18,19,20,21,22; I:16,17,18,19,20,21,22; H:16,17,18,19,20,21,22;'
+          DESIRED_SEATS: 'K:16,17,18,19,20,21,22; I:16,17,18,19,20,21,22; H:16,17,18,19,20,21,22; L:16,17,18,19,20,21,22;'
 
           TARGET_EVENT: 'venge'
           TARGET_SCREEN: '1'
